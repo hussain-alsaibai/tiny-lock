@@ -16,7 +16,8 @@ One file. Zero dependencies. Works everywhere Python 3.8+ runs.
 ## Install
 
 ```bash
-pip install tiny-lock
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-lock.git
 ```
 
 Or just copy `tiny_lock.py` into your project — it's one file, no deps.
